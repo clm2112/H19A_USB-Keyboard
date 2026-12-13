@@ -10,3 +10,5 @@ The Keyboard is connected to a Raspberry Pi Pico.  On the Pico is CircuitPython,
 
 The comments in the code-H19A.py file describe the connection between the Pico and the Keyboard's 34 pin connector.
 The other files are supporting documentation (the schematics of the keyboard from the Heathkit H19A Manual and a photo of the project up to this point.)
+
+Many thanks to Lee Smith for the initial code for Commodore 64 and Atari XE Keyboards that got me started on this Heathkit keyboard.  His work can be found at https://github.com/midicdj1000/RETRO-PICO-KMK-Keyboards 
